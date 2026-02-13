@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Banking</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #A4A4B2  ;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .hero {
+            background: url('images/Depth\ 6\,\ Frame\ 16.jpg') center/cover no-repeat;
+            border-radius: 15px;
+            padding: 120px 20px;
+            margin: 40px auto;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.4);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: #fff;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: 20px auto;
+        }
+
+        .btn-custom-dark {
+            background: linear-gradient(to right, #3d4456, #6f7c96);
+            color: white;
+            border-radius: 8px;
+            padding: 10px 25px;
+        }
+
+        .btn-custom-light {
+            background: #e5e7eb;
+            border-radius: 8px;
+            padding: 10px 25px;
+        }
+
+        .btn-custom-light:hover{
+            background: #d3dbec;
+            color: black;
+        }
+
+        .section-title {
+            color: #ffffff;
+            font-weight: 600;
+            margin-bottom: 30px;
+        }
+
+        .feature-card {
+            background: #485478 ;
+            color: #fff;
+            border: 1px solid #fff;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            aspect-ratio: 4/2;
+        }
+
+        .feature-card i {
+            font-size: 22px;
+            margin-right: 10px;
+        }
+
+        .text-light-custom {
+            color: #000;
+        }
+
+        .content-section {
+            padding: 20px 0;
+        }
+
+        .cta-section{
+            text-align:center;
+            padding:100px 20px;
+            color:#ffffff;
+        }
+
+        .cta-section h2{
+            font-size:42px;
+            font-weight:700;
+        }
+
+        .cta-section p{
+            margin-top:15px;
+            font-size:18px;
+            color:#e4e4e4;
+        }
+
+        .btn-gradient-light{
+            background:#2f3542;
+            color:#fff;
+            border-radius:8px;
+            padding:12px 25px;
+            border:none;
+        }
+
+        .btn-gradient-light:hover{
+            background:#232731 ;
+        }
+
+        footer{
+            background:#e4e5e7;
+            padding:40px 0;
+            text-align:center;
+        }
+
+        footer a{
+            text-decoration:none;
+            color:#2f3542;
+            margin:0 25px;
+            font-weight:500;
+        }
+
+        footer p{
+            margin-top:20px;
+            color:#2f3542;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <div class="hero-content">
+            <h1>Smart, Secure & Simple Online Banking</h1>
+            <p>
+                Manage your money anytime, anywhere with our modern online banking experience.
+                Check balances, transfer money, pay bills, and track expenses securely.
+            </p>
+
+            <div class="d-flex justify-content-center gap-3 mt-4">
+                <button class="btn btn-custom-dark" onclick="window.location.href='login.html'">Log in</button>
+                <button class="btn btn-custom-light" onclick="window.location.href='register.html'">Register</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="content-section">
+        <h3 class="section-title">Why Choose Our Online Banking?</h3>
+
+        <div class="row g-4">
+            <div class="col-md-4 col-lg-2">
+                <div class="feature-card">
+                    <i class="bi bi-shield-check"></i> Secure Transactions
+                </div>
+            </div>
+
+            <div class="col-md-4 col-lg-2">
+                <div class="feature-card">
+                    <i class="bi bi-arrow-left-right"></i> Fast & Easy Transfers
+                </div>
+            </div>
+
+            <div class="col-md-4 col-lg-2">
+                <div class="feature-card">
+                    <i class="bi bi-cursor"></i> User-Friendly Design
+                </div>
+            </div>
+
+            <div class="col-md-4 col-lg-2">
+                <div class="feature-card">
+                    <i class="bi bi-bar-chart"></i> Smart Dashboard
+                </div>
+            </div>
+
+            <div class="col-md-4 col-lg-2">
+                <div class="feature-card">
+                    <i class="bi bi-clock"></i> 24/7 Access
+                </div>
+            </div>
+
+            <div class="col-md-4 col-lg-2">
+                <div class="feature-card">
+                    <i class="bi bi-safe"></i> Mock Safe Environment
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="content-section">
+        <h3 class="section-title">Key Features</h3>
+        <p class="text-light-custom">
+            Account balance overview, Fund transfer (same bank / other bank - mock),
+            Transaction history, Bill payments (electricity, water, mobile),
+            Profile & settings, Notifications & alerts.
+        </p>
+    </div>
+
+    <div class="content-section">
+        <h3 class="section-title">How It Works</h3>
+
+        <div class="row g-4">
+            <div class="col-md-4 col-lg-2">
+                <div class="feature-card">
+                    <i class="bi bi-person-plus"></i> Create Account
+                </div>
+            </div>
+
+            <div class="col-md-4 col-lg-2">
+                <div class="feature-card">
+                    <i class="bi bi-lock"></i> Login Securely
+                </div>
+            </div>
+
+            <div class="col-md-4 col-lg-2">
+                <div class="feature-card">
+                    <i class="bi bi-grid"></i> View Dashboard
+                </div>
+            </div>
+
+            <div class="col-md-4 col-lg-2">
+                <div class="feature-card">
+                    <i class="bi bi-arrow-repeat"></i> Make Transactions
+                </div>
+            </div>
+
+            <div class="col-md-4 col-lg-2">
+                <div class="feature-card">
+                    <i class="bi bi-clock-history"></i> Track History
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="content-section">
+        <h3 class="section-title">Your Security Is Our Priority</h3>
+        <p class="text-light-custom">
+            Secure design principles, authentication, encrypted data flow, and role-based access. Two-Step verification (mock), Secure Login, Session timeout, and Activity monitoring.
+        </p>
+    </div>
+
+    <div class="content-section">
+        <h3 class="section-title">Clean & Powerful Dashboard</h3>
+        <p class="text-light-custom">
+            Clean overview of balance, recent transactions, and quick actions (implying a visual mock/screenshot.)
+        </p>
+    </div>
+
+    <div class="content-section">
+        <h3 class="section-title">Who Can Use This Platform?</h3>
+
+        <div class="row g-4">
+            <div class="col-md-4 col-lg-2">
+                <div class="feature-card">
+                    <i class="bi bi-mortarboard"></i> Students learning UI/UX
+                </div>
+            </div>
+
+            <div class="col-md-4 col-lg-2">
+                <div class="feature-card">
+                    <i class="bi bi-code-slash"></i> Developers Practicing frontend
+                </div>
+            </div>
+
+            <div class="col-md-4 col-lg-2">
+                <div class="feature-card">
+                    <i class="bi bi-display"></i> Trainers & demo projects
+                </div>
+            </div>
+
+            <div class="col-md-4 col-lg-2">
+                <div class="feature-card">
+                    <i class="bi bi-bank"></i> Mock banking transactions
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cta-section">
+        <h2>Ready to Explore Online Banking?</h2>
+        <p>Experience a modern and user-friendly banking interface designed for simplicity and security.</p>
+
+        <div class="mt-4 d-flex justify-content-center gap-3">
+            <button class="btn btn-custom-dark">Start Demo</button>
+            <button class="btn btn-gradient-light" onclick="window.location.href='login.html'">Login Now</button>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <div class="d-flex justify-content-between flex-wrap mb-5">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Features</a>
+            <a href="#">Contact</a>
+            <a href="#">Disclaimer: This is a mock UI</a>
+        </div>
+
+        <p>© 2026 Online Banking Mock. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

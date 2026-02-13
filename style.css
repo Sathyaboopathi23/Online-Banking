@@ -1,0 +1,114 @@
+body {
+    background-color: #A4A4B2;
+    font-family: 'Inter', sans-serif;
+}
+
+.navbar-custom {
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+
+.brand-icon {
+    font-size: 28px;
+    margin-right: 8px;
+}
+
+.navbar-brand {
+    font-size: 28px;
+    font-weight: 600;
+    color: #2f3b52 !important;
+}
+
+.sidebar {
+    min-height: 100%;
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+.sidebar .nav-link {
+    color: #444;
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    transition: 0.3s;
+}
+
+.sidebar .nav-link:hover {
+    background: #f1f2f6;
+}
+
+.sidebar .nav-link.active {
+    background: linear-gradient(to right, #2f3542, #6b7895);
+    color: #fff;
+}
+
+.welcome-card {
+    border: 1px solid black;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.image-card {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.action-btn {
+    background: linear-gradient(to right,#2f3542,#6b7895);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+
+.action-btn:hover {
+    opacity: 0.9;
+}
+
+.table {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.table > thead > tr > th {
+    background-color: #56617f;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+}
+
+.table tbody tr td {
+    background-color: #A4A4B2;
+    border-top: 1px solid #dee2e6;
+    padding: 20px 5px;
+}
+
+footer {
+    background: #e4e5e7;
+    padding: 40px 0;
+    text-align: center;
+    margin-top: 50px;
+}
+
+footer a {
+    text-decoration: none;
+    color: #2f3542;
+    font-weight: 500;
+}
+
+footer p {
+    margin-top: 20px;
+    color: #2f3542;
+}
+
+@media (max-width: 991px) {
+    .sidebar {
+        border-radius: 0;
+    }
+}

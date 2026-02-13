@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Banking</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .section-title {
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        .card-item {
+            background: transparent;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .card-preview img {
+            width: 300px;
+            display: block;
+            border-radius: 14px;
+        }
+
+        .btn-dark {
+        border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light navbar-custom py-3">
+    <div class="container-fluid">
+        <button class="btn d-lg-none" data-bs-toggle="offcanvas" data-bs-target="#mobileSidebar">
+            <i class="bi bi-list fs-3"></i>
+        </button>
+
+        <a class="navbar-brand d-flex align-items-center ms-2" href="banking.html">
+            <i class="bi bi-bank brand-icon"></i>
+            SecureBank
+        </a>
+
+        <div class="d-flex align-items-center gap-3 ms-auto">
+            <button class="btn btn-dark position-relative">
+                <i class="bi bi-bell" style="cursor: pointer;" onclick="window.location.href='notification.html'"></i>
+            </button>
+            <img src="images/754debc058a8e96a90504a0712928f2f5c5cb1f4.png" class="rounded-circle" width="40" style="cursor: pointer;" onclick="window.location.href='profile.html'">
+        </div>
+
+    </div>
+</nav>
+
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileSidebar">
+    <div class="offcanvas-body sidebar d-flex flex-column">
+        <div>
+            <div class="d-flex align-items-center mb-4">
+                <img src="images/c9a2bacc80a3d765d89440e891086b0b3c84cb7e.png" class="rounded-circle me-2" width="40">
+                <strong>Emily Carter</strong>
+            </div>
+
+            <nav class="nav flex-column">
+                <a class="nav-link " href="dashboard.html"><i class="bi bi-house me-2"></i>Dashboard</a>
+                <a class="nav-link" href="accounts.html"><i class="bi bi-credit-card me-2"></i>Accounts</a>
+                <a class="nav-link" href="payments.html"><i class="bi bi-cash me-2"></i>Payments</a>
+                <a class="nav-link" href="tranfers.html"><i class="bi bi-arrow-left-right me-2"></i>Transfers History</a>
+                <a class="nav-link" href="statements.html"><i class="bi bi-file-text me-2"></i>Statements</a>
+                <a class="nav-link active" href="cards.html"><i class="bi bi-wallet2 me-2"></i>Cards</a>
+            </nav>
+        </div>
+
+        <div class="mt-auto">
+            <a class="nav-link" href="help.html"><i class="bi bi-question-circle me-2"></i>Help and Support</a>
+            <a class="nav-link" href="profile.html"><i class="bi bi-gear me-2"></i>Profile & Settings</a>
+        </div>
+
+    </div>
+</div>
+
+<div class="container-fluid mt-4">
+    <div class="row">
+
+        <div class="col-lg-2 d-none d-lg-block">
+            <div class="sidebar shadow h-100 d-flex flex-column">
+
+                <div>
+                    <div class="d-flex align-items-center mb-4">
+                        <img src="images/c9a2bacc80a3d765d89440e891086b0b3c84cb7e.png" class="rounded-circle me-2" width="40">
+                        <strong>Emily Carter</strong>
+                    </div>
+
+                    <nav class="nav flex-column">
+                        <a class="nav-link" href="dashboard.html"><i class="bi bi-house me-2"></i>Dashboard</a>
+                        <a class="nav-link" href="accounts.html"><i class="bi bi-credit-card me-2"></i>Accounts</a>
+                        <a class="nav-link" href="payments.html"><i class="bi bi-cash me-2"></i>Payments</a>
+                        <a class="nav-link" href="transfers.html"><i class="bi bi-arrow-left-right me-2"></i>Transfers History</a>
+                        <a class="nav-link" href="statements.html"><i class="bi bi-file-text me-2"></i>Statements</a>
+                        <a class="nav-link active" href="cards.html"><i class="bi bi-wallet2 me-2"></i>Cards</a>
+                    </nav>
+                </div>
+
+                <div class="mt-auto">
+                    <a class="nav-link" href="help.html"><i class="bi bi-question-circle me-2"></i>Help and Support</a>
+                    <a class="nav-link" href="profile.html"><i class="bi bi-gear me-2"></i>Profile & Settings</a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="col-12 col-lg-10">
+
+            <div class="welcome-card mb-4">
+                <h3>Cards</h3>
+            </div>
+
+            <h5 class="section-title">Debit Cards</h5>
+            <div class="card-item mb-5">
+                <div>
+                    <h6 class="fw-semibold mb-1 text-white">Checking Account Debit Card</h6>
+                    <p class="text-white mb-2">Ending in 4567</p>
+                    <button class="btn btn-dark btn-sm">Manage</button>
+                </div>
+
+                <div class="card-preview debit">
+                    <img src="images/Depth 6, Frame 1.jpg" alt="Debit Card">
+                </div>
+            </div>
+
+            <h5 class="section-title">Credit Cards</h5>
+
+            <div class="card-item">
+                <div>
+                    <h6 class="fw-semibold mb-1 text-white">Rewards Credit Card</h6>
+                    <p class="text-white mb-2">Ending in 8901</p>
+                    <button class="btn btn-dark btn-sm">Manage</button>
+                </div>
+
+                <div class="card-preview credit">
+                    <img src="images/Depth 6, Frame 1 (1).jpg" alt="Credit Card">
+                </div>
+            </div>
+
+            <div class="card-item mt-5">
+                <div>
+                    <h6 class="fw-semibold mb-1 text-white">Travel Credit Card</h6>
+                    <p class="text-white mb-2">Ending in 2345</p>
+                    <button class="btn btn-dark btn-sm">Manage</button>
+                </div>
+
+                <div class="card-preview credit">
+                    <img src="images/Depth 6, Frame 1 (2).jpg" alt="Credit Card">
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 mb-4">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Features</a>
+            <a href="#">Contact</a>
+            <a href="#">Disclaimer: This is a mock UI</a>
+        </div>
+        <p>© 2026 Online Banking Mock. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

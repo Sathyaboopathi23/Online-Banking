@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Banking</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light navbar-custom py-3">
+    <div class="container-fluid">
+        <button class="btn d-lg-none" data-bs-toggle="offcanvas" data-bs-target="#mobileSidebar">
+            <i class="bi bi-list fs-3"></i>
+        </button>
+
+        <a class="navbar-brand d-flex align-items-center ms-2" href="banking.html">
+            <i class="bi bi-bank brand-icon"></i>
+            SecureBank
+        </a>
+
+        <div class="d-flex align-items-center gap-3 ms-auto">
+            <button class="btn btn-dark position-relative">
+                <i class="bi bi-bell" style="cursor: pointer;" onclick="window.location.href='notification.html'"></i>
+            </button>
+            <img src="images/754debc058a8e96a90504a0712928f2f5c5cb1f4.png" class="rounded-circle" width="40" style="cursor: pointer;" onclick="window.location.href='profile.html'">
+        </div>
+
+    </div>
+</nav>
+
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileSidebar">
+    <div class="offcanvas-body sidebar d-flex flex-column">
+        <div>
+            <div class="d-flex align-items-center mb-4">
+                <img src="images/c9a2bacc80a3d765d89440e891086b0b3c84cb7e.png" class="rounded-circle me-2" width="40">
+                <strong>Emily Carter</strong>
+            </div>
+
+            <nav class="nav flex-column">
+                <a class="nav-link active" href="dashboard.html"><i class="bi bi-house me-2"></i>Dashboard</a>
+                <a class="nav-link" href="accounts.html"><i class="bi bi-credit-card me-2"></i>Accounts</a>
+                <a class="nav-link" href="payments.html"><i class="bi bi-cash me-2"></i>Payments</a>
+                <a class="nav-link" href="tranfers.html"><i class="bi bi-arrow-left-right me-2"></i>Transfers History</a>
+                <a class="nav-link" href="statements.html"><i class="bi bi-file-text me-2"></i>Statements</a>
+                <a class="nav-link" href="cards.html"><i class="bi bi-wallet2 me-2"></i>Cards</a>
+            </nav>
+        </div>
+
+        <div class="mt-auto">
+            <a class="nav-link" href="help.html"><i class="bi bi-question-circle me-2"></i>Help and Support</a>
+            <a class="nav-link" href="profile.html"><i class="bi bi-gear me-2"></i>Profile & Settings</a>
+        </div>
+
+    </div>
+</div>
+
+<div class="container-fluid mt-4">
+    <div class="row">
+
+        <div class="col-lg-2 d-none d-lg-block">
+            <div class="sidebar shadow h-100 d-flex flex-column">
+
+                <div>
+                    <div class="d-flex align-items-center mb-4">
+                        <img src="images/c9a2bacc80a3d765d89440e891086b0b3c84cb7e.png" class="rounded-circle me-2" width="40">
+                        <strong>Emily Carter</strong>
+                    </div>
+
+                    <nav class="nav flex-column">
+                        <a class="nav-link active" href="dashboard.html"><i class="bi bi-house me-2"></i>Dashboard</a>
+                        <a class="nav-link" href="accounts.html"><i class="bi bi-credit-card me-2"></i>Accounts</a>
+                        <a class="nav-link" href="payments.html"><i class="bi bi-cash me-2"></i>Payments</a>
+                        <a class="nav-link" href="transfers.html"><i class="bi bi-arrow-left-right me-2"></i>Transfers History</a>
+                        <a class="nav-link" href="statements.html"><i class="bi bi-file-text me-2"></i>Statements</a>
+                        <a class="nav-link" href="cards.html"><i class="bi bi-wallet2 me-2"></i>Cards</a>
+                    </nav>
+                </div>
+
+                <div class="mt-auto">
+                    <a class="nav-link" href="help.html"><i class="bi bi-question-circle me-2"></i>Help and Support</a>
+                    <a class="nav-link" href="profile.html"><i class="bi bi-gear me-2"></i>Profile & Settings</a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="col-12 col-lg-10">
+
+            <div class="welcome-card mb-4">
+                <h3>Welcome back, SATHYA</h3>
+            </div>
+
+            <h5 class="mb-3">Account Overview</h5>
+
+            <div class="image-card mb-4">
+                <img src="images/Depth 5, Frame 0.jpg"
+                     class="img-fluid w-100"
+                     style="height:300px; object-fit:cover;">
+            </div>
+
+            <p class="my-4 fs-5 text-center text-lg-start">**** **** **** 7890</p>
+
+            <div class="d-flex flex-column flex-md-row gap-3 justify-content-between mb-4">
+                <button class="action-btn w-100" onclick="window.location.href='transferMoney.html'">Transfer Money</button>
+                <button class="action-btn w-100" onclick="window.location.href='payments.html'">Pay Bills</button>
+                <button class="action-btn w-100" onclick="window.location.href='tranfers.html'">View Transactions</button>
+            </div>
+
+            <h5 class="mb-3">Recent Transactions</h5>
+
+            <div class="table-responsive">
+                <table class="table table-bordered align-middle">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Description</th>
+                            <th>Sent To</th>
+                            <th>Amount</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-light">
+                        <tr>
+                            <td>2024-01-15</td>
+                            <td>Grocery Store Purchase</td>
+                            <td>UID-10000256458695</td>
+                            <td>- $75.50</td>
+                        </tr>
+                        <tr>
+                            <td>2024-01-14</td>
+                            <td>Salary Deposit</td>
+                            <td>UID-10000856985698</td>
+                            <td class="text-success">+ $3,500.00</td>
+                        </tr>
+                        <tr>
+                            <td>2024-01-12</td>
+                            <td>Online Shopping</td>
+                            <td>UID-10000123654789</td>
+                            <td>- $120.00</td>
+                        </tr>
+                        <tr>
+                            <td>2024-01-10</td>
+                            <td>Restaurant Bill</td>
+                            <td>UID-101023569856712</td>
+                            <td>- $60.75</td>
+                        </tr>
+                        <tr>
+                            <td>2024-01-08</td>
+                            <td>ATM Withdrawal</td>
+                            <td>UID-100156978965423</td>
+                            <td>- $200.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 mb-4">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Features</a>
+            <a href="#">Contact</a>
+            <a href="#">Disclaimer: This is a mock UI</a>
+        </div>
+        <p>© 2026 Online Banking Mock. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
